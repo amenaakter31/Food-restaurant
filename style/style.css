@@ -1,0 +1,406 @@
+@import url('https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+/* font-family: "Work Sans", serif; */
+
+*{
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    font-family: "Work Sans", serif;
+
+}
+hr{
+  width: 100%;
+}
+.btn{
+    padding: 16px 20px;
+    color: rgb(255, 255, 255);
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 16px;
+    letter-spacing: 0%;
+    text-align: center;
+    border-radius: 8px;
+    background: rgb(82, 195, 3);
+    border: none;  
+    cursor: pointer;
+}
+.shop{
+  margin: 15px 20px;
+  background: rgba(82, 195, 3, 0.15);
+  padding: 15px 15px;
+  border-radius: 10px;
+  
+}
+#hero{
+     background-image: linear-gradient( 
+            0deg, 
+        rgb(9, 9, 9) 3.482%,
+        rgba(16, 16, 16, 0) 101.632%), 
+         url(../assets/hero-bg.png);
+         background-size: cover;
+         background-position: center;
+        height: 735px;
+        padding: 10px;
+}
+.subtitle{
+    margin-top: 250px;
+    color: rgb(255, 255, 255);
+    font-size: 22px;
+    font-weight: 600;
+    line-height: 38px;
+    letter-spacing: 0%;
+    text-align: center;
+    opacity: 0.8;
+    margin-bottom: 10px ;
+}
+.title{
+    color: rgb(255, 255, 255);
+    font-size: 50px;
+    font-weight: 700;
+    line-height: 50px;
+    letter-spacing: 0%;
+    text-align: center;
+    /* padding: 10px; */
+    margin-bottom: 16px;
+}
+.description{
+    color: rgb(255, 255, 255);
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 20px;
+    letter-spacing: 0%;
+    text-align: center;
+    opacity: 0.7;
+    margin-bottom: 25px;
+    /* padding: 2px; */
+}
+
+
+#second-section{
+    height: 536px;
+    display: flex;
+    gap: 40px;
+   
+}
+#second-section .img1{
+    width: 50%;
+    background-color: aquamarine;
+    background-image: url(../assets/foods.png);
+    background-size: cover;
+    background-position: center;
+}
+
+.second-section-content{
+    margin: auto 0;
+}
+#second-section .second-section-content .h1{
+    color: rgb(16, 16, 16);
+    font-size: 30px;
+    font-weight: 700;
+    line-height: 30px;
+    letter-spacing: 0%;
+    text-align: center;
+    margin-bottom: 10px;
+   
+
+}
+#second-section .second-section-content .p1{  
+    color: rgb(16, 16, 16);
+    font-family: Work Sans;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 15px;
+    letter-spacing: 0%;
+    text-align: center;
+    opacity: 0.6;
+    margin-bottom: 15px;
+}
+
+#second-section .second-section-content .p2{
+    color: rgb(16, 16, 16);
+    font-family: Work Sans;
+    font-size: 22px;
+    font-weight: 600;
+    line-height: 30px;
+    letter-spacing: 0%;
+    text-align: center;
+    opacity: 0.7;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+#second-section .second-section-content .icons{
+    font-size: 35px;
+    text-align: center;
+    margin-top: 10px;
+}
+#card-box .info{
+    margin: 18px;
+}
+#card-box .container .info .subtitle{
+    color: rgb(16, 16, 16);
+    margin-top: 20px;
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 20px;
+    letter-spacing: 0%;
+    text-align: center;
+    opacity: 0.6;
+    margin-top: 40px;
+    margin-bottom: 30px;
+}
+#card-box .title{
+    color: rgb(16, 16, 16);
+    font-size: 28px;
+    font-weight: 700;
+    line-height: 20px;
+    letter-spacing: 0%;
+    text-align: center;
+}
+.card-container{
+    display: flex;
+    justify-content: space-evenly;
+    margin: 10px;
+    padding: 30px;
+}
+.cards{
+     max-width: 250px;
+}
+#card-box .card-container img{
+    width: 100%;
+    border-radius: 10px;
+}
+.cards h1{
+    color: rgb(16, 16, 16);
+    font-family: Work Sans;
+    font-size: 24px;
+    font-weight: 600;
+    line-height: 30px;
+    letter-spacing: 0%;
+    text-align: center; 
+    margin-bottom: 10px; 
+}
+.cards p{
+    color: rgb(16, 16, 16);
+    font-family: Work Sans;
+    font-size: 11px;
+    font-weight: 500;
+    line-height: 20px;
+    letter-spacing: 0%;
+    text-align: center;
+    opacity: 0.7;
+    margin-bottom: 10px;
+} 
+#section-four .cards{
+    width: 100%;
+    margin: 0 auto;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+#section-four .cards .shop{
+   margin: 15px 35px;
+   background: rgba(82, 195, 3, 0.15);
+}
+#section-four .cards h1{
+   margin-bottom: 10px;
+}
+#section-four .cards p{
+   margin-bottom: 10px;
+}
+#section5th{
+   position: relative;
+}
+#section5th #img{  
+    height: 500px;  
+    background-image: url(../assets/foods.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    opacity: 0.2;
+
+}
+#section5th .details{
+     position: absolute;
+     top: 120px;
+     margin: auto 20%;
+    
+}
+#section5th .details .h1{
+    color: rgb(24, 22, 22);
+    font-size: 40px;
+    font-weight: 700;
+    line-height: 45px;
+    letter-spacing: 0%;
+    text-align: center;
+    margin-bottom: 10px;
+    
+}
+
+#section5th .details .p1{
+    color: rgb(16, 16, 16);
+    font-size: 20px;
+    font-weight: 500;
+    line-height: 28px;
+    letter-spacing: 0%;
+    text-align: center;
+    margin-bottom: 10px;
+}
+#section5th .details .p2{
+    color: rgb(16, 16, 16);
+    font-size: 30px;
+    font-weight: 600;
+    line-height: 38px;
+    letter-spacing: 0%;
+    text-align: center;
+    margin: 10px 0;
+  
+}
+#section5th .details .icons{
+    font-size: 35px;
+    text-align: center;
+    margin: 10px 0;
+}
+
+
+
+/*-----media query------*/
+
+@media(max-width: 767px) {
+    #hero{
+      height: 600px;
+    }
+    .subtitle{
+       margin-top: 150px;
+    }
+    .title{
+        font-size: 30px;
+    }
+    .description{
+        font-size: 13px;
+    }
+  #second-section{
+    flex-direction: column;
+  }
+  #second-section .img1{
+    height: 50%;
+    width: 100%;
+  }
+  #second-section .second-section-content .h1{
+    font-size: 20px;
+   margin-left: 5px;
+   
+  }
+  #second-section .second-section-content hr{
+   margin: 0;
+   
+  }
+
+  #second-section .second-section-content .p2{
+     font-size: 18px;
+  }
+  #second-section .second-section-content .icons{
+     font-size: 30px;
+  }
+  #card-box .container .info .subtitle{
+    font-size: 15px;
+    margin-top: 40px;
+    margin-bottom: 20px;
+  }
+  #card-box .title{
+    margin-top: 10px;
+    font-size: 20px;
+  }
+  .card-container{
+    margin-top: 0;
+    flex-direction: column;
+    gap: 20px;
+  }
+  .cards{
+     margin: 0 auto;
+}
+
+#section5th #img{
+     height: 400px;
+    
+}
+
+#section5th .details .h1{
+    font-size: 20px;
+    line-height: 22px;
+    margin-bottom: 10px;
+}
+#section5th .details .p1{
+    font-size: 12px;
+    line-height: 18px;
+    margin-bottom: 10px;
+
+}
+#section5th .details .p2{
+    font-size: 20px;
+    margin: 10px 0;
+}
+#section5th .details .icons{
+    font-size: 30px;
+    margin-top: 10px;
+}
+}
+
+
+@media only screen and (min-width: 768px) and (max-width: 1024px) { 
+    #second-section .img1{
+    height: 100%;
+    width: 70%;
+  
+  }
+  #second-section .second-section-content .h1{
+    font-size: 20px;
+    margin-right: 20px;
+   
+  }
+  #second-section .second-section-content .p1{
+    margin-right: 20px;
+   
+  }
+  #second-section .second-section-content .p2{
+     font-size: 18px;
+  }
+  #second-section .second-section-content .icons{
+     font-size: 30px;
+  }
+    #card-box .container .info .subtitle{
+    font-size: 15px;
+    margin-top: 40px;
+    margin-bottom: 20px;
+  }
+  #card-box .title{
+    margin-top: 10px;
+    margin-bottom: 0;
+    font-size: 25px;
+  }
+  .card-container{
+    margin-top: 0;
+    gap: 30px;
+    margin: 0 auto;
+  }
+  #section5th .details .h1{
+    font-size: 25px;
+    line-height: 25px;
+    margin-bottom: 10px;
+
+}
+  #section5th .details .p1{
+    font-size: 18px;
+    margin-bottom: 10px;
+
+}
+  #section5th .details .p2{
+    font-size: 25px;
+    margin: 10px 0;
+
+}
+  #section5th .details .icons{
+    font-size: 30px;
+    margin: 10px 0;
+}
+}
